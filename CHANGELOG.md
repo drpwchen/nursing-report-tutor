@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.1.1 — 2026-12-05
+
+### Docs
+- 加 `LICENSE`：CC BY 4.0（`ISO與範本.md` 的評分表項目屬原單位，不在授權範圍內，README 有寫）。
+- 加 GitHub Actions `secret-scan.yml`：每次 push／PR 用 gitleaks 掃有沒有誤放密碼、金鑰。
+- `README.md`：安裝步驟移到前面，前面加「需要什麼、要不要錢」；新增「限制」「授權」「Support 支持」段。
+  程式與家教內容沒有改。
+
 ## v1.1.0 — 2026-11-17
 
 - `check_citations.py` 新增「查文獻」：每一筆參考文獻用 DOI／PMID／篇名查 doi.org、CrossRef、PubMed，
